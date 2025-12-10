@@ -1,10 +1,10 @@
 ## Hi there 👋
-I am Khaly Mbengue . I am currently in the last year of my Data Science Engineering master degree @ Louvain School of Enginerring. \n
-I primarly use Python as programming language. \n
-🔭 I specialize in Data visualisation and cleaning as well as Machine Learning and Deep learning tasks.  \n
-👯 I’m looking to collaborate on Data Science and python projects. \n
-💬 If you want to better understand your data or make it work for you, I can help.  \n
-📫 How to reach me: khalymbengue11811225@gmail.com \n
+I am Khaly Mbengue . I am currently in the last year of my Data Science Engineering master degree @ Louvain School of Enginerring. <br> 
+I primarly use Python as programming language. <br> 
+🔭 I specialize in Data visualisation and cleaning as well as Machine Learning and Deep learning tasks.
+👯 I’m looking to collaborate on Data Science and python projects. 
+💬 If you want to better understand your data or make it work for you, I can help.  
+📫 How to reach me: khalymbengue11811225@gmail.com 
 
 <!--
 **KhalyHackerman/KhalyHackerman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
