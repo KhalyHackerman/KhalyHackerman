@@ -6,7 +6,8 @@ I primarily use **Python** as my main programming language.
 👯 I’m looking to collaborate on **Data Science** and **Python** projects.  
 💬 If you want to better understand your data or make it work for you, I can help.  
 📫 How to reach me: **khalymbengue11811225@gmail.com**
-
+⚡ Fun fact: 
+   - I like TCG's like Yu-gi-oh and Cardfight Vanguard
 
 <!--
 **KhalyHackerman/KhalyHackerman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
