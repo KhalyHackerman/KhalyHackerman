@@ -5,7 +5,7 @@ I primarily use **Python** as my main programming language.
 🔭 I specialize in **data visualization**, **data cleaning**, as well as **machine learning** and **deep learning** tasks.  
 👯 I’m looking to collaborate on **Data Science** and **Python** projects.  
 💬 If you want to better understand your data or make it work for you, I can help.  
-📫 How to reach me: **khalymbengue11811225@gmail.com**
+📫 How to reach me: **khalymbengue11811225@gmail.com** <br>
 ⚡ Fun fact: 
    - I like TCG's like Yu-gi-oh and Cardfight Vanguard
 
