@@ -1,13 +1,14 @@
 ## Hi there 👋
-I am **Khaly Mbengue**, currently in the final year of my **Data Science Engineering Master’s degree** at the **Louvain School of Engineering**.  
-I primarily use **Python** as my main programming language.
+I am **Khaly Mbengue** a **Data Science Engineer** from the **Louvain School of Engineering**.  
+I use **Python** as my main programming language.
 
-🔭 I specialize in **data visualization**, **data cleaning**, as well as **machine learning** and **deep learning** tasks.  
+🔭 I specialize in **data visualization**, **data cleaning**, as well as **machine learning** and **deep learning** tasks but I am also expert in web developpement and health informatics.  
 👯 I’m looking to collaborate on **Data Science** and **Python** projects.  
 💬 If you want to better understand your data or make it work for you, I can help.  
 📫 How to reach me: **khalymbengue11811225@gmail.com** <br>
 ⚡ Fun fact: 
    - I like TCG's like Yu-gi-oh and Cardfight Vanguard
+   - I play volleyball as a setter
 
 <!--
 **KhalyHackerman/KhalyHackerman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
